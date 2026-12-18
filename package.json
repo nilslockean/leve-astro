@@ -12,9 +12,11 @@
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "vitest run",
     "test:e2e": "playwright test",
-    "watch": "vitest"
+    "watch": "vitest",
+    "generate-types": "wrangler types"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/netlify": "^8.2.14",
     "@astrojs/sitemap": "^3.7.6",
