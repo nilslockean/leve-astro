@@ -8,6 +8,8 @@ import sitemap from "@astrojs/sitemap";
 
 import tailwindcss from "@tailwindcss/vite";
 
+import cloudflare from "@astrojs/cloudflare";
+
 // Load environment variables from local .env file into process.env
 dotenv.config();
 
@@ -38,7 +40,7 @@ export default defineConfig({
     }),
   ],
 
-  adapter: netlify(),
+  adapter: cloudflare(),
 
   image: {
     domains: ["cdn.sanity.io"],
